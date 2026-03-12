@@ -1,0 +1,7 @@
+.idea
+.vscode
+.terraform*
+*.tfstate
+*.zip
+terraform/builds/
+node_modules
